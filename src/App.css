@@ -1,0 +1,75 @@
+*{
+    padding-top: 10px;
+    
+}
+table{
+    margin: auto;
+    border: 1px solid #E8E8E8;
+}
+table th{
+    background-color:#C3C1F3;
+    
+}
+
+/* GRID LAYOUT */
+.app-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;  /* Left: Form, Right: Table */
+  gap: 20px;
+  align-items: start;
+  padding: 20px;
+}
+
+/*  FORM STYLING */
+.app-container form {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+
+/* TABLE CONTAINER */
+.app-container table {
+  background-color: white;
+  width: 70%;
+  border-collapse: collapse;
+  box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+
+/*  TABLE HEADER */
+.app-container table th {
+  background-color: #5975cc;
+  color: white;
+  padding: 10px;
+}
+
+/*  TABLE ROWS */
+.app-container table td {
+  padding: 10px;
+  text-align: center;
+}
+
+/*  FILTER & SORT BAR */
+.filter-sort-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.filter-sort-container select {
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/*  MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+  .app-container {
+    grid-template-columns: 1fr;
+  }
+}
+
